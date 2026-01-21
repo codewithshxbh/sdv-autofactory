@@ -187,24 +187,6 @@ Open in browser:
 ```
 http://localhost:3000
 ```
-
----
-
-## How To Explain This Project (One Paragraph)
-
-This project demonstrates a software factory that automatically converts a natural language requirement into a complete Software-Defined Vehicle backend system. Instead of manually building services, APIs, and integrations, the system generates the entire architecture automatically. This mirrors real SDV development workflows where multiple vehicle variants and features require rapid system generation and regeneration.
-
----
-
-## Why This Is Industry-Relevant
-
-- SDV programs require rapid creation of new feature variants
-- Manual backend development does not scale
-- This approach demonstrates automated, template-driven, AI-assisted SDV system generation
-- Reduces development time from days to minutes
-
----
-
 ## Technology Stack
 
 - Node.js
@@ -215,7 +197,3 @@ This project demonstrates a software factory that automatically converts a natur
 - Template-based code generation
 
 ---
-
-## License
-
-MIT
